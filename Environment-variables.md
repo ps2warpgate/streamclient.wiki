@@ -1,4 +1,3 @@
-# Environment Variables
 | Variable | Description |
 | --- | --- |
 | `LOG_LEVEL` | default: `INFO`  |
